@@ -1,0 +1,23 @@
+# 附件
+
+从 [https://github.com/caoyang-sufe/sgscodex](https://github.com/caoyang-sufe/sgscodex) 获取一些示例脚本用于上传，比如下面的提示词使用的附件有：
+
+- [TavernChessStats-0.4.3.js](https://github.com/caoyang-sufe/sgscodex/blob/main/TavernChessStats-0.4.3.js)
+- [AutoRefresh.js](https://github.com/caoyang-sufe/sgscodex/blob/main/AutoRefresh.js)
+- [AutoBuyAndSell.js](https://github.com/caoyang-sufe/sgscodex/blob/main/AutoBuyAndSell.js)
+- 在all_tavernchess_classes.txt（在本仓库./source文件夹下）
+
+---
+
+# 提示词
+
+附件中的TavernChessStats-0.4.3.js是一个用于记录三国杀自走棋游戏过程中的统计数据的篡改猴脚本，它主要通过hook游戏主程序的一些入口函数来动态更新游戏中的一些统计数据，我给你游戏主程序JS中的所有和TavernChess相关的类（在all_tavernchess_classes.txt中，每一行是一个类的JS源码）
+
+目前我已经基于一些关键类（主要是在TavernChessGameManager, TavernChessGameScene, TavernChessGameContext）的入口函数，实现了
+- 操作监听：实时记录最近上阵、最近购买、最近使用的锦囊
+- 状态监听：实时记录手牌区、上阵区、商店区的情况
+- 统计数据并导出：分回合/整局的详细操作数据（购买、刷新、锦囊使用、卡牌出现等）
+
+等功能，后续也进一步实现了自动刷新、自动购买、自动遣散卡牌的功能（在AutoRefresh.js、AutoBuyAndSell.js中）
+
+尝试帮助我实现功能：[补充你想实现的功能]

@@ -18,3 +18,15 @@ python sgs_decrypt.py TavernChessConfig.sgs -o TavernChessConfig.json
 ```
 
 如需获取自走棋相关内容，解压Config.sgs获得的文件夹中有一个TavernChessConfig.sgs，继续对它进行解压，即可获得对应的JSON文件，其中包含了自走棋所有的配置数据。
+
+---
+
+# 260802 补充关键源码和关键数据
+
+`./source`文件夹下补充一些关键的源码和抓取的配置数据，由于`SgsGame.sgs`和`Config.sgs`解压数据太大，因此没有上传，需要的自行抓取。
+
+- `./source/all_tavernchess_classes.txt`: 从`main.js`(即`SgsGame.sgs`解压得到的源码主程序)中抽取的所有和TavernChess相关的类，每行是一个类的源码
+- `./source/TavernChessConfig.sgs`: 从`Config.sgs`解压得到的`TavernChessConfig.sgs`，可以用于测试命令`python sgs_decrypt.py TavernChessConfig.sgs -o TavernChessConfig.json`，解压结果即自走棋配置JSON数据
+- `./source/ChessConf.csv`: 棋子配置数据（表格，从`TavernChessConfig.sgs`解压JSON中摘取，截至260717）
+- `./source/ChessSpellConf.csv.csv`: 锦囊配置数据（表格，从`TavernChessConfig.sgs`解压JSON中摘取，截至260717）
+- `prompt-deepseek-实现其他功能.txt`: 用于让deepseek帮助你实现功能的提示词
