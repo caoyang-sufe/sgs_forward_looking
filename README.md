@@ -23,10 +23,12 @@ python sgs_decrypt.py TavernChessConfig.sgs -o TavernChessConfig.json
 
 # 260802 补充关键源码和关键数据
 
+**一些小伙伴可能想要自己实现其他功能，这里提供一些抓取的关键源码和配置数据，以及一个fewshot的prompt模板，需要用到 [https://github.com/caoyang-sufe/sgscodex](https://github.com/caoyang-sufe/sgscodex) 中已有的一些JS脚本作为附件，推荐 coding 能力较为突出的 deepseek，即可迅速实现想要的功能**
+
 `./source`文件夹下补充一些关键的源码和抓取的配置数据，由于`SgsGame.sgs`和`Config.sgs`解压数据太大，因此没有上传，需要的自行抓取。
 
 - `./source/all_tavernchess_classes.txt`: 从`main.js`(即`SgsGame.sgs`解压得到的源码主程序)中抽取的所有和TavernChess相关的类，每行是一个类的源码
 - `./source/TavernChessConfig.sgs`: 从`Config.sgs`解压得到的`TavernChessConfig.sgs`，可以用于测试命令`python sgs_decrypt.py TavernChessConfig.sgs -o TavernChessConfig.json`，解压结果即自走棋配置JSON数据
 - `./source/ChessConf.csv`: 棋子配置数据（表格，从`TavernChessConfig.sgs`解压JSON中摘取，截至260717）
 - `./source/ChessSpellConf.csv.csv`: 锦囊配置数据（表格，从`TavernChessConfig.sgs`解压JSON中摘取，截至260717）
-- `prompt-deepseek-实现其他功能.txt`: 用于让deepseek帮助你实现功能的提示词
+- `prompt-deepseek-实现其他功能.txt`: **用于让deepseek帮助你实现功能的提示词**
