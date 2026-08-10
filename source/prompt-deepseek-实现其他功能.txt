@@ -5,7 +5,7 @@
 - [TavernChessStats-0.4.3.js](https://github.com/caoyang-sufe/sgscodex/blob/main/TavernChessStats-0.4.3.js)
 - [AutoRefresh.js](https://github.com/caoyang-sufe/sgscodex/blob/main/AutoRefresh.js)
 - [AutoBuyAndSell.js](https://github.com/caoyang-sufe/sgscodex/blob/main/AutoBuyAndSell.js)
-- 在all_tavernchess_classes.txt（在本仓库./source文件夹下）
+- all_tavernchess_classes.txt（在本仓库./source文件夹下）
 
 ---
 
