@@ -6,6 +6,8 @@
 
 - sgsGame.sgs, sgsGame.min.js, Config.sgs, resc 四个文件
   - sgsGame.sgs 和 sgsGame.min.js 直接检索数据包即可，很容易找到，这两个包含了整个游戏的主要运行逻辑，相当于游戏的主程序
+    - https://web.sanguosha.com/10/pc/sgsGame.sgs
+	- https://web.sanguosha.com/10/pc/libs/min/sgsGame.min.js
   - Config.sgs 中包含了卡牌描述相关的内容，目前路径是 https://web.sanguosha.com/10/pc/res/config/Config.sgs
   - resc是辅助解密的一个文件，可能是密钥，路径是 https://web.sanguosha.com/10/pc/libs/min/resc
   
